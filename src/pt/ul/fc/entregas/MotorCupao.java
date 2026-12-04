@@ -10,7 +10,7 @@ public class MotorCupao {
     public static void prepararFatura() {
         // Atenção: Por defeito modoRapido = false (modo lento), pensado
         // so para depurar. Em producao e preciso passar true.
-        prepararFatura(false);
+        prepararFatura(true);
     }
 
     public static void prepararFatura(boolean modoRapido) {

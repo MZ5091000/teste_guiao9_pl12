@@ -10,12 +10,8 @@ public class ProcessadorResumo {
 
     public static void filtrarRecibo() {
         System.out.println("A filtrar recibo");
-        // Este compasso de espera só existe para simular muito trabalho. Deve ser retirado antes de
-        // publicar o código. Sem isso, o programa fica super lento...
-        long fim = System.nanoTime() + 1000 * 10 * 1_000_000L;
-        while (System.nanoTime() < fim) {
+
             // espera ativa
-        }
     }
 
     public static void resumirCatalogo() {
